@@ -41,7 +41,7 @@ const FALLBACK_DEFAULTS = {
 
 const FALLBACK_SETTINGS = {
   allowedTypes: [
-    'Metal Earth', 'ICONX', 'Legends', 'Mega', 'Premium Series', 'MU', 'Piececool', 'Tenyo', 'Microworld', 'Ironstar', 'Picture Kingdom', 'HK Nanyuan', 'Metal Tour', 'DaTang', 'Strato Studio'
+    'Metal Earth', 'ICONX', 'Legends', 'Mega', 'Premium Series', 'MU', 'Piececool', 'Tenyo', 'Microworld', 'Ironstar', 'Picture Kingdom', 'HK Nanyuan', 'Metal Tour', 'DaTang', 'Strato Studio', 'Unbranded'
   ],
   allowedStatus: ['', 'Coming Soon', 'Exclusive', 'Retired']
 };
