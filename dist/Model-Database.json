@@ -15405,6 +15405,22 @@
     },
     {
         "checked": false,
+        "name": "Obsidian Knight Derringer",
+        "number": "MY-N019A",
+        "difficulty": 3,
+        "sheets": 7,
+        "link": "https://diy3dtoys.com/product/obsidian-knight",
+        "category": "Weapons",
+        "type": "MU",
+        "status": "",
+        "releaseDate": "2026",
+        "instructionsLink": "https://diy3dtoys.com/wp-content/uploads/2026/07/MY-N019A-Manual.pdf",
+        "360View": "",
+        "description": "Derringer-Obsidian Knight is a decorative wooden pistol model featuring precision assembly and a striking obsidian-black finish with gold accents. Intricate mechanical linework and geometric detailing create a bold, armored aesthetic. Built-in rubber band ejection mechanism allows for light target play. Functions as both an ornamental display piece and a collectible assembly model. Not a real weapon; for decorative and recreational use only.",
+        "productimage": "https://diy3dtoys.com/wp-content/uploads/2026/11/MY-N019A-1.jpg"
+    },
+    {
+        "checked": false,
         "name": "Pink Seduction Derringer",
         "number": "MY-N019C",
         "difficulty": 3,
