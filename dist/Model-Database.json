@@ -15405,6 +15405,22 @@
     },
     {
         "checked": false,
+        "name": "Pink Seduction Derringer",
+        "number": "MY-N019C",
+        "difficulty": 3,
+        "sheets": 8,
+        "link": "https://diy3dtoys.com/product/derringer-pink-seduction-2",
+        "category": "Uncategorized",
+        "type": "MU",
+        "status": "",
+        "releaseDate": "2026",
+        "instructionsLink": "https://diy3dtoys.com/wp-content/uploads/2026/07/MY-N019C-Derringer-Pink-seduction-Manual.pdf",
+        "360View": "",
+        "description": "Derringer-Pink Seduction is a decorative wooden pistol model featuring precision assembly and dreamy pink-purple tones. Adorned with dimensional blossoms, lace bows, and pearl tassels, this ornamental piece blends feminine romance with mechanical craftsmanship. Includes a rubber band ejection mechanism for light target play. Not a real weapon; intended for display and recreational use only.",
+        "productimage": "https://diy3dtoys.com/wp-content/uploads/2026/11/MY-N019C-2.jpg"
+    },
+    {
+        "checked": false,
         "name": "Terran Spider Mine",
         "number": "SGM-N01",
         "difficulty": null,
