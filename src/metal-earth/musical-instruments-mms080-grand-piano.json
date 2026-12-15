@@ -2,7 +2,7 @@
     "checked": false,
     "name": "Grand Piano",
     "number": "MMS080",
-    "difficulty": null,
+    "difficulty": 5,
     "sheets": 2,
     "link": "https://www.metalearth.com/musical/grand-piano",
     "category": "Musical Instruments",

@@ -2,7 +2,7 @@
     "checked": false,
     "name": "Gantry Building",
     "number": "J065",
-    "difficulty": null,
+    "difficulty": 5,
     "sheets": 4,
     "link": "https://www.crazytoys.co.uk/product/microworld-gantry-3d-metal-model-kits-diy-assemble-puzzle-laser-cut-jigsaw-toy-j065/",
     "category": "Architecture",
@@ -11,6 +11,6 @@
     "releaseDate": "2023-10",
     "instructionsLink": "",
     "360View": "",
-    "description": "",
+    "description": "The 99-piece model measures 18 × 7.1 × 13.7 cm when assembled.",
     "productimage": "https://www.crazytoys.co.uk/wp-content/uploads/2020/01/1-5.jpg"
 }

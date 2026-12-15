@@ -2,7 +2,7 @@
     "checked": false,
     "name": "Boba Fett's Starfighter™",
     "number": "ICX232",
-    "difficulty": null,
+    "difficulty": 8,
     "sheets": 2.7,
     "link": "https://www.metalearth.com/starwars/boba-fetts-starfighter",
     "category": "Star Wars™",
@@ -11,6 +11,6 @@
     "releaseDate": "2024-02",
     "instructionsLink": "https://www.metalearth.com/download/sample/465",
     "360View": "https://www.metalearth.com/360/ICX232",
-    "description": "",
+    "description": "Boba Fett’s starfighter measures 11.5 × 6.8 × 14.5 cm when assembled.",
     "productimage": "https://www.metalearth.com/content/images/thumbs/0004726_boba-fetts-starfighter-trade_570.png"
 }

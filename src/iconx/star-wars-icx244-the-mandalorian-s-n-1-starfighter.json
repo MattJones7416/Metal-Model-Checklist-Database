@@ -2,7 +2,7 @@
     "checked": false,
     "name": "The Mandalorian's N-1 Starfighter™",
     "number": "ICX244",
-    "difficulty": null,
+    "difficulty": 8,
     "sheets": 2.5,
     "link": "https://www.metalearth.com/coming-soon/the-mandalorians-n-1-starfighter",
     "category": "Star Wars™",
@@ -11,6 +11,6 @@
     "releaseDate": "2025-04",
     "instructionsLink": "https://www.metalearth.com/download/sample/517",
     "360View": "https://www.metalearth.com/360/ICX244",
-    "description": "",
+    "description": "The Mandalorian’s N-1 Starfighter measures 20.2 × 12.5 × 4.3 cm when assembled.",
     "productimage": "https://www.metalearth.com/content/images/thumbs/0005093_the-mandalorians-n-1-starfightertrade_570.png"
 }

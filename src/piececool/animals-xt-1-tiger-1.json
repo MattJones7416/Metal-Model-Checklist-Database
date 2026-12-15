@@ -2,8 +2,8 @@
     "checked": false,
     "name": "Tiger 1",
     "number": "XT-1",
-    "difficulty": null,
-    "sheets": null,
+    "difficulty": 3,
+    "sheets": 3,
     "link": "https://www.crazytoys.co.uk/product/piececool-1-72-german-heavy-tank-3d-metal-model-kits-diy-assemble-puzzle-laser-cut-jigsaw-toy-xt-1/",
     "category": "Animals",
     "type": "Piececool",
@@ -11,6 +11,6 @@
     "releaseDate": "2026-04",
     "instructionsLink": "",
     "360View": "",
-    "description": "",
+    "description": "The 159-piece model measures 12 × 5.5 × 4.5 cm when assembled.",
     "productimage": "https://www.crazytoys.co.uk/wp-content/uploads/2022/01/1-4.jpg"
 }
