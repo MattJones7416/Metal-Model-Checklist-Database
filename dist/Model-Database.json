@@ -2129,6 +2129,22 @@
     },
     {
         "checked": false,
+        "name": "Lead Guitar",
+        "number": "M12206",
+        "difficulty": null,
+        "sheets": 1,
+        "link": "3dmetalmodel.com/3d/M12206/",
+        "category": "Musical Instruments",
+        "type": "HK Nanyuan",
+        "status": "",
+        "releaseDate": "",
+        "instructionsLink": "",
+        "360View": "3dmetalmodel.com/3d/M12206/",
+        "description": "",
+        "productimage": ""
+    },
+    {
+        "checked": false,
         "name": "Phonograph",
         "number": "N12201T",
         "difficulty": null,
