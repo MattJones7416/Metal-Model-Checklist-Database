@@ -21995,6 +21995,22 @@
     },
     {
         "checked": false,
+        "name": "La Sagrada Familia\nLa Sagrada Família",
+        "number": "HP360-WS",
+        "difficulty": null,
+        "sheets": null,
+        "link": "https://piececool.world/us/product/la-sagrada-familia/",
+        "category": "Architecture",
+        "type": "Piececool",
+        "status": "",
+        "releaseDate": "",
+        "instructionsLink": "",
+        "360View": "",
+        "description": "",
+        "productimage": "https://piececool.world/us/product/la-sagrada-familia/"
+    },
+    {
+        "checked": false,
         "name": "The Queen Anne's Revenge II",
         "number": "HP362-KR",
         "difficulty": 7,
