@@ -28427,6 +28427,22 @@
     },
     {
         "checked": false,
+        "name": "Sky Royal Palace",
+        "number": "P308-RS",
+        "difficulty": 5,
+        "sheets": 9,
+        "link": "https://piececool.world/uk/product/sky-royal-palace/",
+        "category": "Chinese Culture",
+        "type": "Piececool",
+        "status": "",
+        "releaseDate": "",
+        "instructionsLink": "https://piececool.world/wp-content/uploads/2023/08/HP308.pdf",
+        "360View": "",
+        "description": "",
+        "productimage": ""
+    },
+    {
+        "checked": false,
         "name": "Tianfu Palace",
         "number": "P314-GN",
         "difficulty": 6,
